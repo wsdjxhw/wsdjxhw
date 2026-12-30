@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 270" width="1080" height="270">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#a3cadd"/><stop offset=".62" stop-color="#ffdfcd"/><stop offset="1" stop-color="#fff1cf"/></linearGradient>
+ <linearGradient id="lake" x2="0" y2="1"><stop stop-color="#ffdfc9"/><stop offset="1" stop-color="#7db8bb"/></linearGradient>
+ <clipPath id="frame"><rect width="1080" height="270" rx="22"/></clipPath>
+ <g id="flower" fill="#ffdee3"><circle cy="-9" r="7"/><circle cx="9" cy="-3" r="7"/><circle cx="6" cy="8" r="7"/><circle cx="-6" cy="8" r="7"/><circle cx="-9" cy="-3" r="7"/><circle r="4" fill="#ed8f86"/></g>
+ <path id="p" d="M0 0Q4 -9 17 -4Q11 4 0 0" fill="#ffced8"/>
+</defs>
+<g clip-path="url(#frame)">
+<path fill="url(#sky)" d="M0 0H1080V180H0z"/>
+<circle cx="785" cy="113" r="56" fill="#fff6ce"/>
+<path fill="#fff6e8" opacity=".79" d="M406 67q20 -10 42 -7q38 -42 76 -4q28 -6 50 10zM818 49q20 -8 40 -7q33 -31 63 -1q32 0 44 9zM274 112q38 -13 53 -10q16 -17 44 0l64 10z"/>
+<path fill="#aaaec3" d="M0 118L184 87L360 149L493 110Q513 105 544 121L650 154L842 122L986 66L1080 85V178H0"/>
+<path fill="#759ba7" d="M0 107Q104 65 240 133T487 154L388 181H0M672 174Q721 152 781 157T914 125T1080 87V180H640"/>
+<path fill="#476d79" d="M0 130Q100 104 184 147L321 173H0M824 174Q918 153 947 139Q973 126 995 129L1080 111V182H814"/>
+<path fill="url(#lake)" d="M0 173H1080V270H0z"/>
+<path fill="#fff3cd" d="M720 174h141l-79 6 46 4-89 4 58 5-39 4 77 5-41 3 13 6-75 3 51 -7-28 -5 16 -4-47 -5 39 -9zM745 222h85l-40 4zM755 238h53l-44 4z"/>
+<g stroke="#fff8e4" stroke-width="3" stroke-linecap="round" opacity=".8"><path d="M45 194h85m12 0h27m39 29h100m-66 -35h88m-5 58h55m252 -54h57m-76 51h81m181 -55h142m-67 39h100m-813 21h24"/></g>
+<g fill="none" stroke="#49556a" stroke-width="3" stroke-linecap="round"><path d="M636 74q9 -2 15 6q2 -9 13 -13M679 52q6 -2 11 4q4 -7 10 -7M610 57q5 0 9 4q2 -6 8 -7"/></g>
+<ellipse cx="518" cy="230" rx="125" ry="6" fill="#527b86" opacity=".55"/>
+<path fill="#81483f" d="M400 190Q509 209 639 188L611 220Q602 229 580 229H453Q427 228 400 190"/>
+<path d="M399 190Q511 204 639 188" stroke="#ffbd77" stroke-width="9" stroke-linecap="round"/>
+<path d="M427 210Q501 221 617 207" stroke="#be7052" stroke-width="5" fill="none"/>
+<g stroke="#563e3c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<path fill="#ff992f" d="M460 193C433 143 464 109 499 115C546 109 569 158 541 193Q497 198 460 193Z"/>
+<path d="M499 115q-1 -13 6 -21M499 109q-29 2 -39 -23q34 -4 39 23Z" fill="#619657"/>
+<path d="M492 155v5m33 -6v5m-21 5q5 6 10 -1" fill="none"/>
+<path d="M477 141l3 -1m-6 9h1m7 -18h1" stroke="#ffe68e"/>
+<path d="M491 172h-6m50 -2h-5" stroke="#f07147" stroke-width="7"/>
+<path fill="#455c71" d="M513 193h60l10 -34h-51l-10 34z"/>
+<path d="M547 174l-4 4 4 3m9 -7 4 4 -6 3" stroke="#fff5d4" stroke-width="2.5" fill="none"/>
+</g>
+<path d="M-10 152Q76 79 144 62T315 -9M85 78Q141 28 146 -21M163 55Q254 64 347 19" stroke="#513e50" stroke-width="17" fill="none"/>
+<path d="M-20 201Q56 83 170 61Q62 73 87 -10H-20" fill="#513e50"/>
+<path fill="#e590a5" d="M0 127Q39 139 68 94Q111 109 152 45Q191 66 228 31Q276 37 294 16Q349 62 407 0H0"/>
+<path fill="#ffc0ca" d="M0 99Q46 110 72 73Q138 65 140 32Q198 56 213 11Q305 32 337 0H0"/>
+<g id="petals">
+<use href="#flower" x="49" y="86"/><use href="#flower" x="89" y="69"/><use href="#flower" x="125" y="55"/><use href="#flower" x="175" y="39"/><use href="#flower" x="204" y="14"/><use href="#flower" x="256" y="22"/><use href="#flower" x="316" y="31"/><use href="#flower" x="348" y="20"/><use href="#flower" x="384" y="10"/>
+<use href="#p" transform="translate(230 79) rotate(56)"/><use href="#p" x="163" y="130"/><use href="#p" x="329" y="90"/><use href="#p" transform="translate(384 123) rotate(70)"/><use href="#p" x="351" y="203"/><use href="#p" x="290" y="251"/><use href="#p" x="645" y="220"/><use href="#p" x="433" y="56"/><use href="#p" x="105" y="181"/>
+</g>
+<path d="M0 265Q35 222 73 250Q117 211 155 259L206 270H0M853 270Q908 235 940 252Q960 211 1012 230Q1041 181 1080 204V270" fill="#35586a"/>
+<g transform="translate(1080 283) rotate(180) scale(.5)"><use href="#flower" x="46" y="92"/><use href="#flower" x="90" y="65"/><use href="#flower" x="181" y="59"/></g>
+</g></svg>
